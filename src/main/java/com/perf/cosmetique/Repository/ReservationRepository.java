@@ -1,0 +1,9 @@
+package com.perf.cosmetique.Repository;
+import com.perf.cosmetique.Entitie.Reservation;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+import java.util.List;
+
+public interface ReservationRepository extends JpaRepository<Reservation,Long> {
+    List<Reservation> findByClientId(Long id);
+}
